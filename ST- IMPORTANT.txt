@@ -1,0 +1,105 @@
+https://practice.expandtesting.com/
+
+https://temp-mail.org/en/view/68b67f62a236e40013e7da0d
+
+
+
+In Burp Suite,
+
+👉 Proxy is the core feature that allows you to intercept, view, and modify HTTP(S) traffic between your web browser (or any client) and the target server.
+
+Think of it as a middleman sitting between your browser and the website you’re testing.
+
+How it works:
+
+You configure your browser (or system) to send traffic through Burp’s proxy listener (by default: 127.0.0.1:8080).
+
+When you browse a website, all requests and responses pass through Burp Suite.
+
+Burp lets you see the raw requests, modify them if you want, and then forward them to the server.
+
+Similarly, you can inspect and edit the responses before they reach your browser.
+
+.........................................
+
+
+
+n Burp Suite, the Intruder is a powerful tool used for automated customized attacks on web applications.
+
+Here’s what it does:
+
+🔹 Purpose of Intruder:
+
+It lets you send multiple modified requests automatically to a target.
+
+You can test for things like login brute force, parameter fuzzing, SQL injection, XSS, session token strength, etc.
+
+🔹 How it works:
+
+You capture a request in Burp Proxy (for example, a login request).
+
+Send that request to Intruder.
+
+Define which part(s) of the request you want to attack (e.g., username, password, cookies, headers, parameters).
+
+Choose an attack type (Sniper, Battering Ram, Pitchfork, Cluster Bomb).
+
+Provide a list of payloads (words, numbers, fuzzing strings).
+
+Burp Intruder will replay the request many times with the payloads and show you the responses.
+
+🔹 Main use cases:
+
+Brute force attacks (e.g., guessing usernames and passwords).
+
+Fuzzing input fields to find vulnerabilities.
+
+Testing session handling (e.g., cookies, tokens).
+
+Enumerating hidden values (like product IDs, directories, etc.).
+
+...................................
+
+
+
+In Software Quality Assurance (SQA),
+
+🔒 Security Testing is a type of software testing that ensures the software system or application is protected against threats, vulnerabilities, and unauthorized access. Its goal is to find security flaws in the system so that sensitive data and resources remain safe.
+
+Key Points about Security Testing in SQA:
+
+Definition:
+Security testing is the process of testing software to make sure it defends against attacks and maintains confidentiality, integrity, and availability (CIA) of data.
+
+Purpose:
+
+To identify weaknesses or loopholes.
+
+To ensure the system is resilient to hacking attempts.
+
+To verify data protection, authentication, authorization, encryption, session management, and access control.
+
+Common Types of Security Testing:
+
+Vulnerability Scanning – finding known weaknesses.
+
+Penetration Testing – simulating real-world attacks.
+
+Risk Assessment – analyzing potential risks.
+
+Ethical Hacking – authorized hacking to uncover flaws.
+
+Security Auditing – reviewing code, architecture, and configurations.
+
+Examples:
+
+Checking if a login system prevents SQL Injection.
+
+Verifying that passwords are encrypted in the database.
+
+Ensuring users can’t access data beyond their permissions.
+
+👉 In short:
+Security Testing in SQA = Ensuring the software is safe from internal and external threats, and that it protects sensitive data as intended.
+
+Do you want me to also give you a simple one-line definition for exam/interview purposes?
